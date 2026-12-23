@@ -4,8 +4,10 @@
   "tagline": "System Analyst · Software Engineer · Applied AI",
   "year": null,
   "career": [
-    { "name": "KODEGIRI", "role": "System Analyst", "period": "Jun 2026 to now" },
-    { "name": "minR Technology", "role": "System Analyst", "period": "Aug 2025 to Jul 2026" },
-    { "name": "minR Technology", "role": "System Analyst Intern", "period": "Apr 2025 to Jul 2025" }
+    { "name": "KODEGIRI", "role": "System Analyst", "period": "2026 to now" },
+    { "name": "Arsenic Projects", "role": "Founder", "period": "2022 to now" },
+    { "name": "minR Technology", "role": "Intern to System Analyst", "period": "2025 to 2026" },
+    { "name": "Teaching Factory JKB", "role": "Pentester & Software Dev", "period": "2023 to 2024" },
+    { "name": "PROTIC", "role": "Leader Staff Data Division", "period": "2022 to 2024" }
   ]
 }

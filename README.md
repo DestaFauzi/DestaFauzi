@@ -14,7 +14,7 @@
   <br /><br />
   <img src="wrapped/cards/top.svg" width="100%" alt="Top repos and numbers this year" />
   <br /><br />
-  <img src="wrapped/cards/career.svg" width="100%" alt="Career so far: KODEGIRI, minR Technology" />
+  <img src="wrapped/cards/career.svg" width="100%" alt="Career so far: KODEGIRI, Arsenic Projects, minR Technology, Teaching Factory JKB, PROTIC" />
 </div>
 
 <br />

@@ -474,15 +474,16 @@ function careerCard() {
   const innerW = W - 2 * P - 48;
   items.forEach((it, i) => {
     let c = `<line x1="0" y1="-${rowH - 46}" x2="${innerW}" y2="-${rowH - 46}" stroke="${C.black}" stroke-opacity="0.1" stroke-width="1.5"/>`;
-    const accent = i === 0;
+    const isNow = /to\s+now$/i.test(it.period || "") || i === 0;
     c += text(0, 28, String(i + 1).padStart(2, "0"), { f: "mono", size: 16, fill: C.black, opacity: 0.45 });
-    c += text(52, 32, it.name, { f: "black", size: 34, fill: C.black });
-    const nameEnd = 52 + width(it.name, "black", 34);
+    const nameSize = fit(it.name, "black", 34, 380, 24);
+    c += text(52, 32, it.name, { f: "black", size: nameSize, fill: C.black });
+    const nameEnd = 52 + width(it.name, "black", nameSize);
     const right = `${it.role} · ${it.period}`;
-    const rightMax = innerW - (accent ? nameEnd + 88 : nameEnd + 24);
+    const rightMax = innerW - (isNow ? nameEnd + 88 : nameEnd + 24);
     const rightSize = fit(right.toUpperCase(), "mono", 13, Math.max(rightMax, 180), 10);
     c += label(innerW, 26, right, { fill: C.black, size: rightSize, anchor: "end", opacity: 0.72 });
-    if (accent) c += `<rect x="${nameEnd + 14}" y="6" width="58" height="26" rx="13" fill="${C.primary}"/>` + label(nameEnd + 43, 24, "Now", { fill: C.white, size: 12, anchor: "middle" });
+    if (isNow) c += `<rect x="${nameEnd + 14}" y="6" width="58" height="26" rx="13" fill="${C.primary}"/>` + label(nameEnd + 43, 24, "Now", { fill: C.white, size: 12, anchor: "middle" });
     b += anim(c, "rise", P + 24, top + i * rowH);
   });
   return svg(W, H, b, `${config.displayName}'s career so far`);
