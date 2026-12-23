@@ -1,96 +1,119 @@
-# ⛏️ Desta Fauzi — GitHub Profile
+<!-- Cards in wrapped/cards are regenerated daily by .github/workflows/wrapped.yml. Edit wrapped/config.json to change the text. -->
+
+<div align="center">
+  <img src="wrapped/cards/hero.svg" width="100%" alt="Desta's GitHub Wrapped" />
+</div>
 
 <p align="center">
-  <img src="header.svg" width="100%" alt="DestaFauzi.exe loading world" />
+  <a href="https://linkedin.com/in/destafauzi"><b>LinkedIn</b></a> ·
+  <a href="mailto:destafauzi279@gmail.com"><b>Email</b></a>
 </p>
 
----
+<div align="center">
+  <img src="wrapped/cards/stats.svg" width="100%" alt="GitHub stats this year: contributions, streak, best month, best day, stars, top languages and coding personality" />
+  <br /><br />
+  <img src="wrapped/cards/top.svg" width="100%" alt="Top repos and numbers this year" />
+  <br /><br />
+  <img src="wrapped/cards/career.svg" width="100%" alt="Career so far: KODEGIRI, minR Technology" />
+</div>
 
-### 📦 Crafting Table (Stack)
-
-| Slot | Item |
-| :--- | :--- |
-| 🟫 **Backend** | `Laravel` · `PHP` · `Golang` · `FastAPI` |
-| 🟩 **Frontend** | `Vue.js` · `React.js` |
-| 📱 **Mobile** | `Android` · `iOS` |
-| 🧠 **AI/ML** | `Machine Learning` · `RAG` · `N8N Automation` |
-| ⚙️ **Infra** | `Docker` · `GitLab CI` · `GCP / AWS / Cloudflare` |
-
-<br/>
+<br />
 
 <details>
-  <summary>🗺️ <b>Open Crafting Recipe — Capabilities</b> (click to expand)</summary>
-  <br/>
+<summary><b>About me, the Go version</b></summary>
+<br>
 
-  <!-- Minecraft Crafting Table UI -->
-  <table width="100%" border="1" style="border-collapse: collapse; text-align: center; background-color: #1c1c1c; border-color: #333;">
-    <tr>
-      <td width="26%" height="90" align="center">⛏️<br/><small><b>Sys Design</b><br/>(Diamond Pickaxe)</small></td>
-      <td width="26%" height="90" align="center">🔩<br/><small><b>Full-Stack</b><br/>(Iron Ingot)</small></td>
-      <td width="26%" height="90" align="center">📱<br/><small><b>Mobile</b><br/>(Gold Ingot)</small></td>
-      <td rowspan="3" width="8%" align="center" style="font-size: 32px; background-color: #161616; border-color: #333;">➡️</td>
-      <td rowspan="3" width="14%" align="center" style="background-color: #242b35; border: 2px solid #52baff;">
-        🧑‍💻<br/><b>System Analyst</b><br/><small style="color: #a9ff1c;"><i>(spawned!)</i></small>
-      </td>
-    </tr>
-    <tr>
-      <td width="26%" height="90" align="center">🔴<br/><small><b>Applied ML</b><br/>(Redstone)</small></td>
-      <td width="26%" height="90" align="center">🔮<br/><small><b>Infra</b><br/>(Ender Pearl)</small></td>
-      <td width="26%" height="90" align="center">🛡️<br/><small><b>Cybersec</b><br/>(Shield)</small></td>
-    </tr>
-    <tr>
-      <td width="26%" height="90" align="center">🧠<br/><small><b>AI / RAG</b><br/>(Enchanted Book)</small></td>
-      <td width="26%" height="90" align="center">⚡<br/><small><b>Automation</b><br/>(Redstone Torch)</small></td>
-      <td width="26%" height="90" align="center">🗄️<br/><small><b>Database</b><br/>(Obsidian)</small></td>
-    </tr>
-  </table>
+```go
+package main
 
-  <br/>
-  
-  - 🛠️ **System design first** — plan the build before placing the first block.
-  - 📦 **Full-stack delivery** — mine, craft, and place: DB to API to UI.
-  - 🧠 **Applied ML** — no leaked answers hidden in the preprocessing chest.
-  - ☁️ **Infra-aware** — owns the server, not just what runs on it.
+import "fmt"
+
+type Engineer struct {
+    Name         string
+    Role         string
+    Company      string
+    Education    string
+    Interests    []string
+    CurrentFocus string
+}
+
+func main() {
+    me := Engineer{
+        Name:      "Desta Fauzi",
+        Role:      "System Analyst",
+        Company:   "KODEGIRI",
+        Education: "D4 Cybersecurity Engineering",
+        Interests: []string{
+            "System Design & Analysis",
+            "Full-Stack Engineering",
+            "Applied AI & Machine Learning",
+            "RAG & Workflow Automation",
+            "Cybersecurity & Secure SDLC",
+            "Cloud Infrastructure",
+        },
+        CurrentFocus: "Designing and shipping reliable, scalable systems",
+    }
+    fmt.Printf("Hello, World! I'm %s\n", me.Name)
+}
+```
+
 </details>
 
 <details>
-  <summary>🎮 <b>Achievement Unlocked</b> (click to expand)</summary>
-  <br/>
-  
-  - 🏆 **"Getting an Upgrade"** — D4 Cybersecurity Engineering
-  - 🏆 **"Diamonds!"** — System Analyst, enterprise-scale delivery
-  - 🏆 **"We Need to Go Deeper"** — Building AI/ML pipelines end-to-end
+<summary><b>Tech stack</b></summary>
+<br>
+
+<details open>
+<summary><b>Backend & Languages</b></summary>
+<br>
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
 </details>
 
----
+<details open>
+<summary><b>Frontend & Mobile</b></summary>
+<br>
 
-### 📊 Stats & Discoveries
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+
+</details>
+
+<details open>
+<summary><b>AI / ML & Automation</b></summary>
+<br>
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FA243C?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-000000?style=for-the-badge&logo=openai&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+</details>
+
+<details open>
+<summary><b>Infrastructure & DevOps</b></summary>
+<br>
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+</details>
+
+</details>
+
+<br />
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=DestaFauzi&show_icons=true&title_color=52baff&icon_color=a9ff1c&text_color=ffffff&bg_color=181818&border_color=333333&hide_border=false" alt="GitHub Stats" width="48%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DestaFauzi&layout=compact&title_color=52baff&icon_color=a9ff1c&text_color=ffffff&bg_color=181818&border_color=333333&hide_border=false" alt="Top Languages" width="48%" />
-</p>
-
-<!-- Pac-Man Contribution Graph Animation -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DestaFauzi/DestaFauzi/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DestaFauzi/DestaFauzi/output/pacman-contribution-graph.svg">
-    <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/DestaFauzi/DestaFauzi/output/pacman-contribution-graph.svg" width="98%">
-  </picture>
-</p>
-
----
-
-### 🌐 Multiplayer Server (Connect)
-
-💬 *Feel free to connect or invite me to your server/project!*
-
-* **IP / LinkedIn:** [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/destafauzi)
-* **Email:** [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:destafauzi@example.com)
-
-<br/>
-
-<p align="center">
-  <b><code>[ Not chasing green squares. Only chasing diamonds. ]</code></b>
+  <img src="https://komarev.com/ghpvc/?username=DestaFauzi&style=flat-square&color=FA243C&label=profile+views" alt="Profile views" />
+  <br />
+  <sub>Wrapped cards refresh every day via GitHub Actions.</sub>
 </p>
